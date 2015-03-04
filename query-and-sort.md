@@ -1,4 +1,4 @@
-  {
+    {
   "sort": [
     {
       "created_at": {
@@ -57,4 +57,4 @@
   "explain": "true",
   "from": 0,
   "size": 20
-  }
+    }
